@@ -1,0 +1,9 @@
+{
+  "note": "A written example of a stream pool inventory, not an export from a tenancy.",
+  "name": "orders-events-pool",
+  "is_private": true,
+  "streams": [
+    {"name": "orders-created", "partitions": 3, "retention_in_hours": 48, "expected_mb_per_second": 1.8, "consumer_lag_hours": 2, "state": "ACTIVE"},
+    {"name": "orders-shipped", "partitions": 2, "retention_in_hours": 72, "expected_mb_per_second": 0.9, "consumer_lag_hours": 1, "state": "ACTIVE"}
+  ]
+}
