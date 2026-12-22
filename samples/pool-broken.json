@@ -1,0 +1,9 @@
+{
+  "name": "checkout-events-pool",
+  "is_private": false,
+  "streams": [
+    {"name": "checkout-started", "partitions": 1, "retention_in_hours": 24, "expected_mb_per_second": 4.5, "consumer_lag_hours": 26, "state": "ACTIVE"},
+    {"name": "checkout-failed", "partitions": 8, "retention_in_hours": 12, "expected_mb_per_second": 0.4, "consumer_lag_hours": 0, "state": "ACTIVE"},
+    {"name": "checkout-audit", "partitions": 2, "retention_in_hours": 168, "expected_mb_per_second": 0.2, "consumer_lag_hours": 3, "state": "FAILED"}
+  ]
+}
